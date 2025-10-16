@@ -1,0 +1,18 @@
+{
+  "name": "sheetscanner-bg-gen",
+  "version": "1.0.0",
+  "description": "SVG background generator for desktop wallpapers",
+  "type": "module",
+  "scripts": {
+    "start": "node ./generateBg.ts",
+    "build": "node ./node_modules/typescript/bin/tsc generateBg.ts",
+    "test-small": "node ./generateBg.ts --res 800x600 --spacing 20 --out ./out"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "sharp": "^0.34.4"
+  }
+}
